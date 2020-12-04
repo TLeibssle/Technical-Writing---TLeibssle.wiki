@@ -13,6 +13,7 @@ More normal text
 | Row 2 | Row 2 | Row 2|
 | Row 3 | Row 3 | Row 3|
 
+![Black Square](https://github.com/TLeibssle/Technical-Writing---TLeibssle/blob/main/Das%20Schwarze%20Quadrat.png)
 
 
 
