@@ -1,11 +1,17 @@
-# Introduction
+# Table of Content
+
+1. [Introduction](#Introduction) 
+2. [Sub-headline 1](#Sub-headline-1)
+3. [Sub-headline 2](#Sub-headline-2)
+
+## Introduction
 
 The plan for the near future is to create a structured and well organised page with examples of my technical writing skills.
 
-## Sub-headline 1
+### Sub-headline 1
 Normal text
 
-## Sub-headline 2
+### Sub-headline 2
 More normal text
 
 | Title 1 | Title 2 | Title 3 |
@@ -13,7 +19,7 @@ More normal text
 | Row 2 | Row 2 | Row 2|
 | Row 3 | Row 3 | Row 3|
 
-![Black Square](https://github.com/TLeibssle/Technical-Writing---TLeibssle/blob/main/Das%20Schwarze%20Quadrat.png)
+
 
 
 
