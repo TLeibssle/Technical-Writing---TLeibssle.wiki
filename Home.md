@@ -8,5 +8,12 @@ Normal text
 ## Sub-headline 2
 More normal text
 
+| Title 1 | Title 2 | Title 3 |
+--- | --- | ---
+| Row 2 | Row 2 | Row 2|
+| Row 3 | Row 3 | Row 3|
+
+
+
 
 
