@@ -28,5 +28,9 @@ More normal text
 
 
 
+![Hotel87](https://github.com/TLeibssle/Technical-Writing---TLeibssle/blob/main/Hotel%2087.png?raw=true)
+
+
+
 
 
